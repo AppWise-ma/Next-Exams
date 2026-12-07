@@ -1,0 +1,21 @@
+{
+  "name": "next-exams",
+  "owner": {
+    "name": "AppWise (NextSoftware)",
+    "url": "https://www.nextsoftware.dev"
+  },
+  "metadata": {
+    "description": "AI skills for Next Exams, the exam and assessment builder for Joomla.",
+    "version": "6.5.0"
+  },
+  "plugins": [
+    {
+      "name": "next-exams",
+      "source": "./",
+      "description": "Skills for Next Exams (Joomla exams and quizzes): work with exams, questions and grading over MCP, build exams, prepare question import files, set up and troubleshoot Next Exams.",
+      "version": "6.5.0",
+      "category": "productivity",
+      "keywords": ["joomla", "exam", "quiz", "assessment", "question-bank", "mcp", "next-exams"]
+    }
+  ]
+}

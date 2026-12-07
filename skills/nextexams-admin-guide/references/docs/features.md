@@ -1,0 +1,151 @@
+# Features
+
+The full feature list, grouped by what you are trying to do. Linked words open the in-depth guide.
+
+- **Authoring**
+  - [Question bank](features/question-bank.md)
+    - Sixteen question types, six of them [visual](features/question-bank.md#visual-question-types): image choice, range, hotspot, image marking, graph and puzzle
+    - [Speaking questions](features/speaking-questions.md): a role-play card, preparation time and a recorded answer, marked with a rubric
+    - Hierarchical [subject tree](features/question-bank.md#subjects)
+    - [Tags](features/question-bank.md#tags) and [custom fields](features/question-bank.md#custom-fields)
+    - [Maths with LaTeX and KaTeX](features/mathematics.md) and a curated [media library](features/question-bank.md#rich-text-maths-and-media)
+    - Question [versioning with an approval workflow](features/question-bank.md#versioning-and-approval)
+    - [Bulk delete](features/question-bank.md#deleting-several-questions-at-once) that leaves questions in use alone and lists them
+  - [Exam Studio](features/exam-builder.md)
+    - Write questions inside the exam or pick them from the bank
+    - [Preview](features/exam-builder.md#preview) the real exam page
+    - Random pool rules
+    - [Sections](features/exam-builder.md#sections), [shuffling](features/exam-builder.md#shuffling) and per-question points
+    - Per-exam result policy
+    - [Auto-close policy](features/exam-builder.md#auto-close-abandoned-attempts) for abandoned attempts
+  - [Exam parts](features/exam-parts.md)
+    - Passages beside the questions on a [split screen](features/exam-parts.md#the-split-screen), as tabs on a phone
+    - Per-part [timers and reading time](features/exam-parts.md#timers-and-reading-time)
+    - [Strict or relaxed](features/exam-parts.md#strict-and-relaxed-exams) movement between parts, forward-only navigation and closing a part on exit
+    - [One question at a time](features/exam-parts.md#one-question-at-a-time) within a part
+    - [Highlights and private notes](features/exam-parts.md#highlights-and-private-notes) that no staff member ever sees
+  - [Listening audio](features/listening-audio.md)
+    - A recording per part, under exam conditions or with a simple player
+    - A play limit counted by the server, and a checking pause before the part closes
+    - Private storage, with a [hosting check](features/listening-audio.md#hosting-requirements) for nginx
+  - [Blueprints](features/blueprints.md)
+    - Start an exam from an OET-style or IELTS-style structure, with an example score scale
+  - [Import and export](features/import-export.md)
+    - CSV with your own column mapping
+    - Aiken and GIFT, import only
+    - Moodle XML, import and export; export carries multiple choice, true/false, short answer and essay
+    - QTI 2.1, import and export, covering every question type
+- **Taking an exam**
+  - [Exam runner](features/exam-runner.md)
+    - Server-authoritative [timing](features/exam-runner.md#timing) and delta [autosave](features/exam-runner.md#autosave)
+    - Single-page or one-question-per-page [layouts](features/exam-runner.md#layouts)
+    - [Pause and resume](features/exam-runner.md#pause-and-resume)
+    - [Practice mode](features/exam-runner.md#practice-mode)
+    - [Mark for review](features/exam-runner.md#mark-for-review)
+    - A no-JavaScript fallback that still submits
+  - [Access gates](configuration/access-gates.md)
+    - The six access types
+    - Opening and closing windows
+    - Attempt caps and cooldowns
+  - [Integrity signals](features/integrity-signals.md)
+    - Detection-only focus-loss, paste, tab-switch and fullscreen-exit counters
+    - Recorded and shown, never used to fail anyone automatically
+- **Results, grading and analysis**
+  - [Grading and results](features/grading-and-results.md)
+    - Automatic grading with partial credit
+    - [Manual essay marking](features/grading-and-results.md#manual-grading)
+    - [Locked review](features/grading-and-results.md#locked-review)
+    - [Result-release timing](features/grading-and-results.md#result-release)
+    - [The score as a percentage, points or both](features/grading-and-results.md#how-the-score-is-shown), per exam
+    - [Per-subject breakdowns](features/grading-and-results.md#per-subject-breakdown)
+    - An [answer review](features/grading-and-results.md#answer-review) showing each answer beside the correct one, and a score by part
+  - [Score scales](features/score-scales.md)
+    - Scaled scores and grades, such as 0–500 with grades A–E, from raw marks or the percentage
+    - The grade decides pass; a library to copy from, and each exam's own table
+    - [Recalculating](features/score-scales.md#recalculating-results) results after a change
+  - [Analytics and reports](features/analytics-and-reports.md)
+    - [Item difficulty and discrimination](features/analytics-and-reports.md#item-analysis)
+    - Per-student reports
+    - CSV export
+    - [Scheduled email reports](features/analytics-and-reports.md#scheduled-reports)
+- **Certificates and recognition**
+  - [Certificates](features/certificates.md)
+    - A visual designer and automatic issue on a pass
+    - Sequential numbering, validity and expiry
+    - [Frozen snapshots](features/certificates.md#frozen-snapshots)
+    - A [public QR verification page](features/certificates.md#public-verification)
+    - A **My Certificates** page for learners
+  - [My progress](features/my-progress.md)
+    - Score by subject under each attempt in **My Attempts**
+    - A **My progress by subject** page: latest, best and overall per subject, weakest first
+    - Guest attempts join the account when the visitor signs in in the same browser
+- **Live invigilation**
+  - [Live monitoring](features/live-monitoring.md)
+    - A real-time board that puts whoever needs a human first
+    - One-click help for a person or a [whole room](features/live-monitoring.md#acting-on-a-whole-room), including extra time for everyone after an interruption (whole-room extra time needs a Joomla account with permission)
+    - [Projector displays](features/live-monitoring.md#projector-screens) for the room and for staff
+    - A full audit log
+    - [Accountless invigilator invites](features/live-monitoring.md#accountless-invigilators) by link, PIN or QR code
+- **People and access**
+  - [Roles and permissions](configuration/roles-and-permissions.md)
+    - Next Exams' own role system
+    - Grants actions per feature to Joomla users or groups
+    - Independent of Joomla's global ACL
+  - [Cohorts and enrollment](configuration/cohorts-and-enrollment.md)
+    - Hand-picked rosters and mirrored Joomla user groups
+    - Email invitations for people without accounts
+    - Per-exam access rules
+  - [Access passes](features/access-passes.md)
+    - Timed access to a set of exams and cohorts, granted by hand, by CSV or through the REST API
+    - Idempotent grants for shops, renewals that stack, and webhooks for every change
+    - Off by default; no prices or payments in Next Exams
+- **Integrations and automation**
+  - [LTI 1.3](integrations/lti.md)
+    - Launch exams from an LMS
+    - Choose them with Deep Linking
+    - Pass scores back to the gradebook
+  - [Webhooks](webhooks/setup.md)
+    - HMAC-signed outbound HTTP notifications on submission, grading, certificate issue and access pass changes
+    - Retry and a delivery log
+  - [REST API](rest-api/getting-started.md)
+    - A documented API with an OpenAPI 3.1 description
+    - Default-deny bearer tokens scoped per capability
+  - [MCP Server](integrations/mcp-server.md)
+    - Connect Claude, Cursor, VS Code and other AI assistants with an MCP key
+    - 32 tools in eight toolsets: exams, question bank, grading, results, cohorts, certificates and access passes
+    - Off / Read / Read & write per toolset, never beyond the key owner's role
+    - A dry run for every change, and undo for 30 days
+  - [Notifications](configuration/notifications.md)
+    - Per-event email templates and merge tokens
+    - A delivery queue with retry
+- **Administration**
+  - [App Manager](configuration/app-manager.md)
+    - Switch any of twenty-seven optional capabilities on or off
+    - Disabling hides the interface and blocks the endpoints without deleting data
+  - [Settings](configuration/settings.md): the seven sections for formatting, colours, exams, SEF / SEO, notifications, taking modes and monitoring
+  - [SEF URLs and SEO](configuration/sef-urls.md)
+    - Clean exam addresses and aliases
+    - The optional subject path
+    - Canonical links and redirects
+  - [Languages and RTL](configuration/languages-and-rtl.md)
+    - The seven shipped languages
+    - Adding a language later
+    - Arabic right to left
+  - [Site modules and menu items](configuration/site-modules.md)
+    - The six site modules
+    - The `{nextexam}` shortcode
+    - The menu item types that put Next Exams on the front end
+  - [Scheduled tasks](configuration/scheduled-tasks.md): the five background routines, [housekeeping](configuration/scheduled-tasks.md#housekeeping), and what silently stops working without them
+  - [Security and privacy](configuration/security-and-privacy.md)
+    - GDPR export and erasure, including notes, recordings and access passes
+    - [Private storage](configuration/security-and-privacy.md#private-storage) for audio and recordings
+    - The logging category
+    - The default-deny endpoint contract
+- **Accessibility**
+  - [WCAG 2.1 AA remediation](features/accessibility.md) of the whole exam-taking flow
+    - Skip link and live regions
+    - Managed focus and unique accessible names
+    - Non-colour state cues
+    - Reduced-motion support
+- **AI**
+  - [AI features](ai.md): the MCP server and Agent Skills; AI-ready documentation and AI help inside Next Exams are coming

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/AppWise-ma/Next-Exams/schemas/question-create.schema.json",
+  "title": "Next Exams question",
+  "description": "The arguments of the question_create MCP tool: one question with its answer key. Generated from the Next Exams 6.5.0 MCP server (tool `question_create`).",
+  "type": "object",
+  "properties": {
+    "question_type": {
+      "type": "string",
+      "enum": [
+        "mcq_single",
+        "mcq_multiple",
+        "true_false",
+        "short_answer",
+        "essay",
+        "ordering",
+        "matching"
+      ]
+    },
+    "exam_id": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Make it private to this exam (needs exams:write too)."
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 255,
+      "description": "A short name for the bank (not shown to learners)."
+    },
+    "stem": {
+      "type": "string",
+      "maxLength": 50000,
+      "description": "The question as learners read it. HTML allowed; maths as \\( ... \\)."
+    },
+    "explanation": {
+      "type": "string",
+      "maxLength": 20000,
+      "description": "Shown with the answers on the result page."
+    },
+    "subject_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Subject id (subject_list); 0 = none."
+    },
+    "difficulty": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "1 (easy) to 5 (hard)."
+    },
+    "default_points": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "shuffle_options": {
+      "type": "boolean"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 100
+      }
+    },
+    "choices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "correct": {
+            "type": "boolean"
+          },
+          "feedback": {
+            "type": "string",
+            "maxLength": 2000,
+            "description": "Shown after answering, in practice mode."
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "description": "mcq_single / mcq_multiple: the choices, in order."
+    },
+    "correct_answer": {
+      "type": "boolean",
+      "description": "true_false: true when the statement is true."
+    },
+    "accepted_answers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 500
+      },
+      "description": "short_answer: every answer that counts as right."
+    },
+    "case_sensitive": {
+      "type": "boolean",
+      "description": "short_answer (default false)."
+    },
+    "numeric": {
+      "type": "boolean",
+      "description": "short_answer: compare as numbers."
+    },
+    "tolerance": {
+      "type": "number",
+      "description": "short_answer with numeric: allowed difference."
+    },
+    "min_words": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000,
+      "description": "essay"
+    },
+    "max_words": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000,
+      "description": "essay"
+    },
+    "grading_notes": {
+      "type": "string",
+      "maxLength": 5000,
+      "description": "essay: what a grader should look for (not shown to learners)."
+    },
+    "items_in_order": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 1000
+      },
+      "description": "ordering: the items in their correct order (shown shuffled)."
+    },
+    "pairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "maxLength": 1000
+          },
+          "match": {
+            "type": "string",
+            "maxLength": 1000
+          }
+        },
+        "required": [
+          "prompt",
+          "match"
+        ]
+      },
+      "description": "matching: each prompt with its match."
+    }
+  },
+  "required": [
+    "question_type",
+    "title",
+    "stem"
+  ],
+  "additionalProperties": false
+}

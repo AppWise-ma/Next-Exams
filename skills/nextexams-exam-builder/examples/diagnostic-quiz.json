@@ -1,0 +1,41 @@
+{
+  "title": "Fractions: where are you now?",
+  "description": "<p>A short check of what you already know about fractions. It is not marked for a grade: answer every question, and guess if you are not sure.</p>",
+  "subject_id": 12,
+  "time_limit_minutes": 20,
+  "max_attempts": 2,
+  "pass_mark": 60,
+  "access_type": "open",
+  "attempt_mode": "exam",
+  "result_release": "immediate",
+  "show_answers": true,
+  "show_pass_fail": false,
+  "shuffle_questions": false,
+  "shuffle_options": true,
+  "sections": [
+    {
+      "title": "Equivalent fractions",
+      "draw_rules": [
+        { "draw_count": 1, "subject_id": 13, "difficulty": 1 },
+        { "draw_count": 2, "subject_id": 13, "difficulty": 2 },
+        { "draw_count": 1, "subject_id": 13, "difficulty": 4 }
+      ]
+    },
+    {
+      "title": "Adding and subtracting",
+      "draw_rules": [
+        { "draw_count": 1, "subject_id": 14, "difficulty": 1 },
+        { "draw_count": 2, "subject_id": 14, "difficulty": 2 },
+        { "draw_count": 1, "subject_id": 14, "difficulty": 4 }
+      ]
+    },
+    {
+      "title": "Fractions, decimals and percentages",
+      "draw_rules": [
+        { "draw_count": 1, "subject_id": 15, "difficulty": 1 },
+        { "draw_count": 2, "subject_id": 15, "difficulty": 2 },
+        { "draw_count": 1, "subject_id": 15, "difficulty": 4 }
+      ]
+    }
+  ]
+}

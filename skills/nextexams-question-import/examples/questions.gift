@@ -1,0 +1,14 @@
+$CATEGORY: Physics/Mechanics
+
+// A line starting with // is a comment.
+::Units of speed:: The SI unit of speed is {=metres per second ~kilometres per hour#Not the SI unit ~miles per hour#Not the SI unit}
+
+::Vector quantities:: Which of these are vector quantities? {=Velocity =Force ~Mass#Mass has no direction ~Temperature}
+
+::Newton's first law:: Name the law that says an object keeps moving at constant velocity unless a force acts on it. {=Newton's first law =the first law of motion =law of inertia}
+
+::Gravity:: Near the Earth's surface, g in metres per second squared is about {#9.81:0.05}
+
+::Mass and weight:: Mass and weight are the same quantity. {F}
+
+::Inertia:: Explain inertia in your own words, with one example from daily life. {}

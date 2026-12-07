@@ -1,0 +1,6 @@
+question_type,title,stem,points,option1,option2,option3,option4,correct,accepted,explanation,quiz
+mcq_single,Symbol for sodium,What is the chemical symbol for sodium?,1,So,Na,Sd,S,B,,Sodium's symbol comes from its Latin name natrium.,Chemistry/Elements
+mcq_multiple,Noble gases,Which of these are noble gases?,2,Neon,Nitrogen,Argon,Oxygen,"A,C",,Neon and argon are in group 18.,Chemistry/Elements
+true_false,Boiling point of water,Water boils at 100 °C at sea level.,1,True,False,,,A,,At standard pressure (1 atm) water boils at 100 °C.,Chemistry/Basics
+short_answer,Lightest element,Name the lightest element.,1,,,,,,Hydrogen|H,Hydrogen has one proton and no neutron in its most common form.,Chemistry/Elements
+essay,Why metals conduct,Explain in a few sentences why metals conduct electricity.,5,,,,,,,Look for free (delocalised) electrons that carry charge.,Chemistry/Bonding

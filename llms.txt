@@ -1,0 +1,21 @@
+# Next Exams: AI tools
+
+> Next Exams is an exam and assessment builder for Joomla 4.4, 5 and 6 (question bank with sixteen question types, Exam Studio, timed exam runner, hand and automatic grading, results, analytics, certificates, cohorts, access passes, LTI 1.3, REST API, webhooks). This repository holds its MCP server set-up and Agent Skills; the extension itself is at https://www.nextsoftware.dev/joomla-extensions/next-exams (documentation: https://www.nextsoftware.dev/documentation/next-exams).
+
+## MCP server
+- [Connect an AI client](mcp/README.md): switch on the MCP Server app, make an MCP key (`nxm_`) with the toolsets it may use, add the server
+- [Claude Code](mcp/clients/claude-code.md), [Claude Desktop](mcp/clients/claude-desktop.md), [Cursor](mcp/clients/cursor.md), [VS Code](mcp/clients/vscode.md), [Windsurf](mcp/clients/windsurf.md), [other clients](mcp/clients/other.md)
+- [Tool reference](docs/tools.md): every tool, prompt and resource with its arguments, grouped by toolset, with dry run and undo
+
+## Skills
+- [nextexams-mcp-workflows](skills/nextexams-mcp-workflows/SKILL.md): build an exam from notes, grading queue, finish grading and release results, results report, weak-question review, cohorts, passes and certificates over MCP
+- [nextexams-exam-builder](skills/nextexams-exam-builder/SKILL.md): design a diagnostic quiz, practice quiz or graded exam and check its exam_create arguments
+- [nextexams-question-import](skills/nextexams-question-import/SKILL.md): prepare and check CSV, Aiken, GIFT, Moodle XML and QTI 2.x question files
+- [nextexams-admin-guide](skills/nextexams-admin-guide/SKILL.md): install, configure and use Next Exams, from its documentation
+- [nextexams-troubleshooting](skills/nextexams-troubleshooting/SKILL.md): diagnose and fix problems
+
+## Formats
+- [Exam JSON schema](schemas/exam-create.schema.json): the exam_create arguments
+- [Question JSON schema](schemas/question-create.schema.json): the question_create arguments
+- [Questions CSV](schemas/questions-csv.md): CSV import columns
+- [Examples](examples/): question files in every import format and example exams

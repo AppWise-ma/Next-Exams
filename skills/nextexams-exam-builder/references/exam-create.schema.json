@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/AppWise-ma/Next-Exams/schemas/exam-create.schema.json",
+  "title": "Next Exams exam",
+  "description": "The arguments of the exam_create MCP tool: an exam's settings and its sections of fixed questions or draw rules. Generated from the Next Exams 6.5.0 MCP server (tool `exam_create`).",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 20000,
+      "description": "Shown on the exam page. HTML allowed."
+    },
+    "subject_id": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Subject id (subject_list); 0 = none."
+    },
+    "time_limit_minutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10080,
+      "description": "0 = untimed."
+    },
+    "max_attempts": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000,
+      "description": "0 = unlimited."
+    },
+    "pass_mark": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Percent needed to pass."
+    },
+    "access_type": {
+      "type": "string",
+      "enum": [
+        "access_level",
+        "open",
+        "guest",
+        "code",
+        "restricted",
+        "pass"
+      ],
+      "description": "Who may start it: access_level (Joomla viewing level), open (anyone; guests by token), guest, code (an access code), restricted (cohorts / groups / users set in the Studio), pass (an access pass)."
+    },
+    "attempt_mode": {
+      "type": "string",
+      "enum": [
+        "exam",
+        "practice"
+      ],
+      "description": "practice ignores the time limit and attempt cap."
+    },
+    "result_release": {
+      "type": "string",
+      "enum": [
+        "immediate",
+        "after_close",
+        "manual",
+        "scheduled"
+      ],
+      "description": "When learners see their result: immediate, after_close (after open_until), manual (a person releases it in the Studio), scheduled (at release_at)."
+    },
+    "release_at": {
+      "type": "string",
+      "maxLength": 40,
+      "description": "For scheduled release: YYYY-MM-DD HH:MM in your time zone."
+    },
+    "show_answers": {
+      "type": "boolean",
+      "description": "Show the correct answers on the released result."
+    },
+    "show_pass_fail": {
+      "type": "boolean",
+      "description": "Tell the learner whether they passed."
+    },
+    "shuffle_questions": {
+      "type": "boolean"
+    },
+    "shuffle_options": {
+      "type": "boolean"
+    },
+    "open_from": {
+      "type": "string",
+      "maxLength": 40,
+      "description": "YYYY-MM-DD HH:MM in your time zone; empty = no start."
+    },
+    "open_until": {
+      "type": "string",
+      "maxLength": 40,
+      "description": "YYYY-MM-DD HH:MM in your time zone; empty = no end."
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "An existing section of this exam, to keep it."
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 255
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 5000
+          },
+          "points_per_question": {
+            "type": "number",
+            "minimum": 0
+          },
+          "questions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "question_id": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "points": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Overrides the question's default points."
+                }
+              },
+              "required": [
+                "question_id"
+              ]
+            },
+            "description": "Fixed questions, in order."
+          },
+          "draw_rules": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "draw_count": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 500
+                },
+                "subject_id": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "difficulty": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 5,
+                  "description": "1 to 5"
+                },
+                "question_type": {
+                  "type": "string",
+                  "maxLength": 32
+                },
+                "points": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "draw_count"
+              ]
+            },
+            "description": "Random draws from the bank at each attempt."
+          }
+        }
+      },
+      "description": "The whole structure, in order."
+    }
+  },
+  "required": [
+    "title"
+  ],
+  "additionalProperties": false
+}

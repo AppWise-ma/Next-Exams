@@ -1,0 +1,37 @@
+{
+  "title": "Biology end-of-term exam",
+  "description": "<p>60 minutes. Part A is multiple choice; part B asks for short written answers, marked by your teacher.</p>",
+  "subject_id": 20,
+  "time_limit_minutes": 60,
+  "max_attempts": 1,
+  "pass_mark": 50,
+  "access_type": "access_level",
+  "attempt_mode": "exam",
+  "result_release": "scheduled",
+  "release_at": "2027-06-20 09:00",
+  "show_answers": false,
+  "show_pass_fail": true,
+  "shuffle_questions": true,
+  "shuffle_options": true,
+  "open_from": "2027-06-14 09:00",
+  "open_until": "2027-06-14 12:00",
+  "sections": [
+    {
+      "title": "Part A: multiple choice",
+      "points_per_question": 1,
+      "draw_rules": [
+        { "draw_count": 10, "subject_id": 21, "question_type": "mcq_single" },
+        { "draw_count": 10, "subject_id": 22, "question_type": "mcq_single" },
+        { "draw_count": 5, "subject_id": 23, "question_type": "mcq_multiple", "points": 2 }
+      ]
+    },
+    {
+      "title": "Part B: written answers",
+      "questions": [
+        { "question_id": 410, "points": 5 },
+        { "question_id": 411, "points": 5 },
+        { "question_id": 412, "points": 10 }
+      ]
+    }
+  ]
+}

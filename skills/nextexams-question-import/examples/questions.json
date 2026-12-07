@@ -1,0 +1,77 @@
+{
+  "questions": [
+    {
+      "question_type": "mcq_single",
+      "title": "Fractions: add unlike denominators",
+      "stem": "What is \\(\\frac{1}{2} + \\frac{1}{3}\\)?",
+      "choices": [
+        { "text": "\\(\\frac{5}{6}\\)", "correct": true },
+        { "text": "\\(\\frac{2}{5}\\)", "feedback": "You added the tops and the bottoms. Find a common denominator first." },
+        { "text": "\\(\\frac{1}{6}\\)", "feedback": "You multiplied the fractions instead of adding them." },
+        { "text": "\\(\\frac{2}{6}\\)", "feedback": "Check the numerators after using 6 as the denominator." }
+      ],
+      "explanation": "Use 6 as the common denominator: \\(\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}\\).",
+      "difficulty": 2,
+      "default_points": 1,
+      "tags": ["fractions"],
+      "category": "Maths/Fractions"
+    },
+    {
+      "question_type": "mcq_multiple",
+      "title": "Fractions: equal to one half",
+      "stem": "Which fractions are equal to \\(\\frac{1}{2}\\)?",
+      "choices": [
+        { "text": "\\(\\frac{2}{4}\\)", "correct": true },
+        { "text": "\\(\\frac{3}{6}\\)", "correct": true },
+        { "text": "\\(\\frac{2}{3}\\)" },
+        { "text": "\\(\\frac{4}{6}\\)" }
+      ],
+      "default_points": 2,
+      "category": "Maths/Fractions"
+    },
+    {
+      "question_type": "true_false",
+      "title": "Fractions: bigger denominator",
+      "stem": "\\(\\frac{1}{8}\\) is bigger than \\(\\frac{1}{4}\\).",
+      "correct_answer": false,
+      "explanation": "With the same numerator, the bigger denominator gives the smaller fraction.",
+      "category": "Maths/Fractions"
+    },
+    {
+      "question_type": "short_answer",
+      "title": "Decimals: one quarter",
+      "stem": "Write \\(\\frac{1}{4}\\) as a decimal.",
+      "accepted_answers": ["0.25"],
+      "numeric": true,
+      "tolerance": 0,
+      "category": "Maths/Decimals"
+    },
+    {
+      "question_type": "ordering",
+      "title": "Fractions: smallest to largest",
+      "stem": "Put these fractions in order, smallest first.",
+      "items_in_order": ["\\(\\frac{1}{5}\\)", "\\(\\frac{1}{3}\\)", "\\(\\frac{1}{2}\\)", "\\(\\frac{3}{4}\\)"],
+      "default_points": 2,
+      "category": "Maths/Fractions"
+    },
+    {
+      "question_type": "matching",
+      "title": "Fractions to percentages",
+      "stem": "Match each fraction with its percentage.",
+      "pairs": [
+        { "prompt": "1/2", "match": "50%" },
+        { "prompt": "1/4", "match": "25%" },
+        { "prompt": "1/10", "match": "10%" }
+      ],
+      "default_points": 3,
+      "category": "Maths/Decimals"
+    },
+    {
+      "question_type": "essay",
+      "title": "Fractions: explain a mistake",
+      "stem": "A learner says \\(\\frac{1}{2} + \\frac{1}{2} = \\frac{2}{4}\\). Explain the mistake to them.",
+      "default_points": 4,
+      "category": "Maths/Fractions"
+    }
+  ]
+}

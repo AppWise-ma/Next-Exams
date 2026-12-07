@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Moodle XML that Next Exams imports: one question of each type it reads.
+     Import: Next Exams > Configuration > Import, tick "Create subjects from categories". -->
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/Biology/Cells</text></category>
+  </question>
+
+  <question type="multichoice">
+    <name><text>Powerhouse of the cell</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which organelle releases energy from glucose?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Mitochondria carry out aerobic respiration.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answer fraction="100"><text>Mitochondrion</text><feedback><text>Right.</text></feedback></answer>
+    <answer fraction="0"><text>Nucleus</text><feedback><text>The nucleus holds the DNA.</text></feedback></answer>
+    <answer fraction="0"><text>Ribosome</text><feedback><text>Ribosomes make proteins.</text></feedback></answer>
+    <answer fraction="0"><text>Cell wall</text><feedback><text>The cell wall gives support.</text></feedback></answer>
+    <tags><tag><text>organelles</text></tag></tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>Plant cell parts</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of these are found in plant cells but not in animal cells?</p>]]></text></questiontext>
+    <defaultgrade>2</defaultgrade>
+    <single>false</single>
+    <answer fraction="50"><text>Cell wall</text></answer>
+    <answer fraction="50"><text>Chloroplast</text></answer>
+    <answer fraction="-50"><text>Cell membrane</text></answer>
+    <answer fraction="-50"><text>Mitochondrion</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>Bacteria and nuclei</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Bacteria have a nucleus.</p>]]></text></questiontext>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="0"><text>true</text></answer>
+    <answer fraction="100"><text>false</text></answer>
+  </question>
+
+  <question type="matching">
+    <name><text>Organelle functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match each organelle with its job.</p>]]></text></questiontext>
+    <defaultgrade>3</defaultgrade>
+    <subquestion format="html"><text><![CDATA[<p>Nucleus</p>]]></text><answer><text>Holds the DNA</text></answer></subquestion>
+    <subquestion format="html"><text><![CDATA[<p>Ribosome</p>]]></text><answer><text>Makes proteins</text></answer></subquestion>
+    <subquestion format="html"><text><![CDATA[<p>Chloroplast</p>]]></text><answer><text>Carries out photosynthesis</text></answer></subquestion>
+  </question>
+
+  <question type="category">
+    <category><text>$course$/top/Biology/Respiration</text></category>
+  </question>
+
+  <question type="shortanswer">
+    <name><text>Gas released</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which gas does aerobic respiration release?</p>]]></text></questiontext>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100"><text>carbon dioxide</text></answer>
+    <answer fraction="100"><text>CO2</text></answer>
+  </question>
+
+  <question type="numerical">
+    <name><text>ATP per glucose</text></name>
+    <questiontext format="html"><text><![CDATA[<p>About how many ATP does aerobic respiration make from one glucose molecule?</p>]]></text></questiontext>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100"><text>32</text><tolerance>4</tolerance></answer>
+  </question>
+
+  <question type="ordering">
+    <name><text>Stages of respiration</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Put the stages of aerobic respiration in order.</p>]]></text></questiontext>
+    <defaultgrade>3</defaultgrade>
+    <answer fraction="1"><text>Glycolysis</text></answer>
+    <answer fraction="2"><text>Krebs cycle</text></answer>
+    <answer fraction="3"><text>Electron transport chain</text></answer>
+  </question>
+
+  <question type="cloze">
+    <name><text>Respiration equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Glucose + {1:SHORTANSWER:=oxygen} gives carbon dioxide + {1:SHORTANSWER:=water} + energy.</p>]]></text></questiontext>
+    <defaultgrade>2</defaultgrade>
+  </question>
+
+  <question type="essay">
+    <name><text>Anaerobic respiration</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Explain why muscles feel tired after a sprint. Use the words <em>anaerobic</em> and <em>lactic acid</em>.</p>]]></text></questiontext>
+    <defaultgrade>5</defaultgrade>
+  </question>
+</quiz>

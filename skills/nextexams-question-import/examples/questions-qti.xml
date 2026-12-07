@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- QTI 2.1 items that Next Exams imports. A file may hold one assessmentItem or many, at any depth;
+     this wrapper element is only a container. -->
+<items xmlns="http://www.imsglobal.org/xsd/imsqti_v2p1">
+  <assessmentItem identifier="q1" title="Largest planet" adaptive="false" timeDependent="false">
+    <responseDeclaration identifier="RESPONSE" cardinality="single" baseType="identifier">
+      <correctResponse><value>B</value></correctResponse>
+    </responseDeclaration>
+    <itemBody>
+      <choiceInteraction responseIdentifier="RESPONSE" shuffle="true" maxChoices="1">
+        <prompt>Which is the largest planet of the Solar System?</prompt>
+        <simpleChoice identifier="A">Saturn</simpleChoice>
+        <simpleChoice identifier="B">Jupiter</simpleChoice>
+        <simpleChoice identifier="C">Neptune</simpleChoice>
+        <simpleChoice identifier="D">Earth</simpleChoice>
+      </choiceInteraction>
+    </itemBody>
+  </assessmentItem>
+
+  <assessmentItem identifier="q2" title="Gas giants" adaptive="false" timeDependent="false">
+    <responseDeclaration identifier="RESPONSE" cardinality="multiple" baseType="identifier">
+      <correctResponse><value>A</value><value>C</value></correctResponse>
+    </responseDeclaration>
+    <itemBody>
+      <choiceInteraction responseIdentifier="RESPONSE" shuffle="true" maxChoices="0">
+        <prompt>Which of these planets are gas giants?</prompt>
+        <simpleChoice identifier="A">Jupiter</simpleChoice>
+        <simpleChoice identifier="B">Mars</simpleChoice>
+        <simpleChoice identifier="C">Saturn</simpleChoice>
+        <simpleChoice identifier="D">Venus</simpleChoice>
+      </choiceInteraction>
+    </itemBody>
+  </assessmentItem>
+
+  <assessmentItem identifier="q3" title="Pluto" adaptive="false" timeDependent="false">
+    <responseDeclaration identifier="RESPONSE" cardinality="single" baseType="identifier">
+      <correctResponse><value>F</value></correctResponse>
+    </responseDeclaration>
+    <itemBody>
+      <choiceInteraction responseIdentifier="RESPONSE" shuffle="false" maxChoices="1">
+        <prompt>Pluto is classed as a planet.</prompt>
+        <simpleChoice identifier="T">True</simpleChoice>
+        <simpleChoice identifier="F">False</simpleChoice>
+      </choiceInteraction>
+    </itemBody>
+  </assessmentItem>
+
+  <assessmentItem identifier="q4" title="Closest star" adaptive="false" timeDependent="false">
+    <responseDeclaration identifier="RESPONSE" cardinality="single" baseType="string">
+      <correctResponse><value>Sun</value></correctResponse>
+      <mapping defaultValue="0">
+        <mapEntry mapKey="Sun" mappedValue="1"/>
+        <mapEntry mapKey="The Sun" mappedValue="1"/>
+      </mapping>
+    </responseDeclaration>
+    <itemBody>
+      <p>Which star is closest to the Earth? <textEntryInteraction responseIdentifier="RESPONSE" expectedLength="15"/></p>
+    </itemBody>
+  </assessmentItem>
+
+  <assessmentItem identifier="q5" title="Planets from the Sun" adaptive="false" timeDependent="false">
+    <responseDeclaration identifier="RESPONSE" cardinality="ordered" baseType="identifier">
+      <correctResponse><value>ME</value><value>VE</value><value>EA</value><value>MA</value></correctResponse>
+    </responseDeclaration>
+    <itemBody>
+      <orderInteraction responseIdentifier="RESPONSE" shuffle="true">
+        <prompt>Put these planets in order from the Sun.</prompt>
+        <simpleChoice identifier="EA">Earth</simpleChoice>
+        <simpleChoice identifier="MA">Mars</simpleChoice>
+        <simpleChoice identifier="ME">Mercury</simpleChoice>
+        <simpleChoice identifier="VE">Venus</simpleChoice>
+      </orderInteraction>
+    </itemBody>
+  </assessmentItem>
+
+  <assessmentItem identifier="q6" title="Moons" adaptive="false" timeDependent="false">
+    <responseDeclaration identifier="RESPONSE" cardinality="multiple" baseType="directedPair">
+      <correctResponse><value>P1 M1</value><value>P2 M2</value><value>P3 M3</value></correctResponse>
+    </responseDeclaration>
+    <itemBody>
+      <matchInteraction responseIdentifier="RESPONSE" shuffle="true" maxAssociations="3">
+        <prompt>Match each moon with its planet.</prompt>
+        <simpleMatchSet>
+          <simpleAssociableChoice identifier="P1" matchMax="1">Titan</simpleAssociableChoice>
+          <simpleAssociableChoice identifier="P2" matchMax="1">Europa</simpleAssociableChoice>
+          <simpleAssociableChoice identifier="P3" matchMax="1">Phobos</simpleAssociableChoice>
+        </simpleMatchSet>
+        <simpleMatchSet>
+          <simpleAssociableChoice identifier="M1" matchMax="1">Saturn</simpleAssociableChoice>
+          <simpleAssociableChoice identifier="M2" matchMax="1">Jupiter</simpleAssociableChoice>
+          <simpleAssociableChoice identifier="M3" matchMax="1">Mars</simpleAssociableChoice>
+        </simpleMatchSet>
+      </matchInteraction>
+    </itemBody>
+  </assessmentItem>
+
+  <assessmentItem identifier="q7" title="Life on Mars" adaptive="false" timeDependent="false">
+    <responseDeclaration identifier="RESPONSE" cardinality="single" baseType="string"/>
+    <itemBody>
+      <extendedTextInteraction responseIdentifier="RESPONSE" expectedLines="8">
+        <prompt>Why do scientists look for water on Mars? Answer in a short paragraph.</prompt>
+      </extendedTextInteraction>
+    </itemBody>
+  </assessmentItem>
+</items>

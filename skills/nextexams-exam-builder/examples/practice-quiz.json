@@ -1,0 +1,24 @@
+{
+  "title": "Cells: practice quiz",
+  "description": "<p>Practise as often as you like. Each answer is checked as you go.</p>",
+  "subject_id": 21,
+  "access_type": "open",
+  "attempt_mode": "practice",
+  "result_release": "immediate",
+  "show_answers": true,
+  "show_pass_fail": false,
+  "shuffle_questions": true,
+  "shuffle_options": true,
+  "sections": [
+    {
+      "title": "Cells",
+      "questions": [
+        { "question_id": 301 },
+        { "question_id": 302 },
+        { "question_id": 303 },
+        { "question_id": 304, "points": 3 },
+        { "question_id": 305 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "next-exams",
+  "version": "6.5.0",
+  "description": "Skills for Next Exams, the exam and assessment builder for Joomla: work with exams, questions and grading over MCP, build exams and quizzes, prepare question import files, set up and troubleshoot Next Exams.",
+  "author": {
+    "name": "AppWise (NextSoftware)",
+    "url": "https://www.nextsoftware.dev"
+  },
+  "homepage": "https://www.nextsoftware.dev/joomla-extensions/next-exams",
+  "repository": "https://github.com/AppWise-ma/Next-Exams",
+  "license": "GPL-2.0-only",
+  "keywords": ["joomla", "exam", "quiz", "assessment", "question-bank", "mcp", "agent-skills", "next-exams"]
+}
