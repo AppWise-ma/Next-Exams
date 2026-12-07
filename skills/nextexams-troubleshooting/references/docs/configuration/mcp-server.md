@@ -1,6 +1,6 @@
 # MCP Server
 
-The MCP Server app lets AI assistants work with Next Exams. Claude, Cursor, VS Code and other tools that speak the Model Context Protocol (MCP) connect to your site with an **MCP key**. You can then ask "build a 20-question quiz on fractions from these notes", "what is waiting to be graded?" or "which questions in the Biology final are too hard?", and the assistant reads and changes Next Exams for you.
+The MCP Server app lets an AI assistant such as Claude work in Next Exams on your Joomla site. MCP (Model Context Protocol) is a standard way for AI assistants to use other software. Claude, Cursor, VS Code and other tools that speak MCP connect to your site with an **MCP key**. You can then ask "build a 20-question quiz on fractions from these notes", "what is waiting to be graded?" or "which questions in the Biology final are too hard?", and the assistant reads and changes Next Exams for you.
 
 MCP Server is an app of its own: switch it on in **App Manager** (it is off on a new site). It works without the other apps. Its tools for results, cohorts, certificates and access passes show only while the Analytics, Cohorts, Certificates and Access passes apps are on.
 
@@ -67,7 +67,7 @@ claude mcp add --transport http nextexams "https://www.example.com/index.php?opt
 
 The MCP server needs HTTPS. Plain HTTP only works on a local development site (`localhost` or a `.test` address).
 
-Ready-made skills that teach an assistant how to work with Next Exams (workflows over MCP, building exams, preparing question imports, the admin guide, troubleshooting) and the set-up guides for each AI tool are on [GitHub](https://github.com/AppWise-ma/Next-Exams).
+Ready-made skills teach an assistant how to work with Next Exams: see [Agent Skills](https://www.nextsoftware.dev/documentation/next-exams/agent-skills). The set-up guides for each AI tool are in the [Next Exams repository on GitHub](https://github.com/AppWise-ma/Next-Exams). For step-by-step tasks (build an exam, grade, report), see [Get started with AI](https://www.nextsoftware.dev/documentation/next-exams/working-with-ai/getting-started).
 
 ## What the assistant can do
 
@@ -92,6 +92,8 @@ A few things to know:
 The server also offers ready-made prompts that many AI tools show as commands: **Build an exam from notes**, **Work through the grading queue**, **Results report**, **Review weak questions** and **Import questions from text**.
 
 ## Undo what an assistant changed
+
+*The Changes tab lists what assistants changed with your keys. Undo puts one change back.*
 
 The **Changes** tab lists what assistants changed with your MCP keys, newest first; a Super User sees everyone's. Click **Undo** to put a change back as it was. Undo is refused when someone has changed the same thing again since, so a later change is never lost. A few changes cannot be undone: finishing the grading of an attempt (the emails and certificates have gone out) and a new version of an answered question.
 

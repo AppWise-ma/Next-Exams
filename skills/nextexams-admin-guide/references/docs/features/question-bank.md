@@ -218,6 +218,8 @@ Tick the questions in the list (or the box in the header to select the whole pag
 
 One question in use never blocks the rest of the selection. The selection checkboxes appear only for users with the **delete** permission on questions.
 
+*Four questions selected. The bar with **Delete** appears only while questions are selected.*
+
 Editing a question never disturbs answers already given: each option keeps its identity when the question is saved, so an answer recorded before an edit is still graded correctly after it.
 
 ---

@@ -107,4 +107,4 @@ A key also stops working when it expires, when its owner's Joomla account is blo
 | The assistant cannot find a tool | The key does not open that toolset, or opens it at **Read** only, or the tool's app is off. Click **Edit** on the key and raise the level. |
 | `FORBIDDEN` on a call | Your Next Exams role does not allow it. An administrator changes roles on **Configuration → Roles**. |
 
-Full documentation: [MCP Server](https://www.nextsoftware.dev/documentation/next-exams/integrations/mcp-server) on nextsoftware.dev.
+Full documentation: [MCP Server](https://www.nextsoftware.dev/documentation/next-exams/configuration/mcp-server) on nextsoftware.dev.

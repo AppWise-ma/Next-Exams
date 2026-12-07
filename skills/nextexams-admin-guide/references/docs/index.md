@@ -1,6 +1,6 @@
 # Next Exams
 
-Exam and assessment management for Joomla — a fifteen-type question bank, a server-authoritative exam runner, automatic grading, certificates and live invigilation, all inside your own site.
+**Next Exams** is an exam and assessment builder for Joomla. It keeps a question bank of sixteen question types, builds exams in the Exam Studio, runs them for signed-in learners and guests, grades them and issues certificates, all inside your own site.
 
 ## What It Does
 
@@ -9,6 +9,8 @@ Joomla has no native way to assess anyone. Sites that need one usually reach for
 Next Exams brings the whole assessment lifecycle into Joomla. Authors build a reusable question bank filed against a subject tree, then assemble exams from fixed questions, randomised pools, or a mix of both. Examinees sit the exam in a runner where the clock, the question set and the score all live on the server, so a tampered browser changes nothing — and because the runner is a real HTML form enhanced with JavaScript rather than replaced by it, it still submits with scripting switched off.
 
 After the submit, fourteen of the fifteen question types grade themselves with partial credit; essays queue for a human marker. Results can be released immediately, on a schedule, or by hand, broken down per subject so a learner knows what to revise. Passing can issue a PDF certificate with a public QR verification page. Meanwhile you can watch the room live, see which questions are doing no discriminating work, and push every result out over LTI 1.3, signed webhooks or a token-authenticated JSON API.
+
+An AI assistant such as Claude can work in Next Exams too, through the built-in MCP server: build an exam from your notes, turn a document into questions, propose marks for essays you approve, or write a results report. See [Working with AI](working-with-ai/getting-started.md). Webhooks also feed automation tools such as [n8n](integrations/n8n.md), [Zapier](integrations/zapier.md) and [Make](integrations/make.md).
 
 ## Key Concepts
 

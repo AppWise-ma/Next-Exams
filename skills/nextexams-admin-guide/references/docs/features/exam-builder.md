@@ -232,6 +232,8 @@ The **Access** panel of the exam settings decides who may sit the exam, and the 
 | Show pass / fail to learners | On by default. Turn it off for a practice or diagnostic quiz: learners then see their score and the subjects to review, never the pass mark or Passed / Not passed, and the pass and fail messages are not shown. The pass mark is then labelled **Topic review threshold**: a subject scored below it is marked *Needs review*. See [Hiding pass / fail](#hiding-pass-and-fail). |
 | Score scale | Report a scaled score and a grade, with the grade deciding pass. See [Score scales](score-scales.md). |
 
+*The Results settings: **Show the score as** picks how the score is written, and the **Result message** replaces the pass and fail messages while pass / fail is hidden.*
+
 ### Hiding pass and fail
 
 A practice or diagnostic quiz often has no real pass mark: it only tells learners which topics to revise. Switch off **Show pass / fail to learners** under **Results** for such a quiz. Learners then never see a verdict:

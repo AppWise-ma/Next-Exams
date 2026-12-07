@@ -142,7 +142,19 @@ Yes. Next Exams is a full LTI 1.3 tool provider. Register the platform, launch a
 
 ### Can other systems react when someone finishes?
 
-Yes. Webhooks fire on submission, grading and certificate issue. Each request is signed with HMAC-SHA256 over the raw body so the receiver can verify it came from you, failures retry with backoff, and every attempt is recorded in a delivery log.
+Yes. Webhooks fire on submission, grading, certificate issue and access pass changes. Each request is signed with HMAC-SHA256 over the raw body so the receiver can verify it came from you, failures retry with backoff, and every attempt is recorded in a delivery log. See [Setting up webhooks](webhooks/setup.md).
+
+### Does it work with Zapier, Make or n8n?
+
+Yes, through webhooks: point a webhook at the automation tool's webhook address and choose the events. Step-by-step pages: [n8n](integrations/n8n.md), [Zapier](integrations/zapier.md) and [Make](integrations/make.md). For calls the other way, such as giving an access pass after a sale, use the REST API.
+
+### Can results go to Slack or Microsoft Teams?
+
+Yes, through a small relay: n8n, Zapier, Make, Power Automate or a short script receives the webhook and posts the message. Next Exams has no built-in Slack or Teams connection. See [Slack](integrations/slack.md) and [Microsoft Teams](integrations/microsoft-teams.md).
+
+### Can an AI assistant such as Claude work in Next Exams?
+
+Yes. The MCP Server app lets Claude and other AI tools build exams, write questions, help with grading and write results reports, as you and within your role. Every change can be checked with a dry run first and undone for 30 days. Start with [Get started with AI](working-with-ai/getting-started.md).
 
 ### Is there an API?
 
@@ -150,11 +162,11 @@ Yes. A REST API, served by Joomla's Web Services application, lets external prog
 
 ### Does it integrate with the rest of Joomla?
 
-Yes — a shortcode that puts an exam's start screen into any article, a Smart Search adapter that indexes publicly-discoverable exams, GDPR export and erasure through Joomla's privacy component, and six site modules for exams, results, search, leaderboards, certificates and a single exam.
+Yes — plugin events your own system plugin can listen to ([Plugin events](integrations/plugin-events.md)), a shortcode that puts an exam's start screen into any article, a Smart Search adapter that indexes publicly-discoverable exams, GDPR export and erasure through Joomla's privacy component, and six site modules for exams, results, search, leaderboards, certificates and a single exam.
 
 ### What if I do not want all of this?
 
-Switch it off. The App Manager turns twenty-one optional capabilities on and off individually. A disabled app disappears from the interface and its endpoints refuse requests, but no data is touched, so re-enabling restores it exactly as it was.
+Switch it off. The App Manager turns twenty-seven optional capabilities on and off individually. A disabled app disappears from the interface and its endpoints refuse requests, but no data is touched, so re-enabling restores it exactly as it was.
 
 ---
 

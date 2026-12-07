@@ -36,6 +36,8 @@ Every delivery is a JSON `POST` with the same envelope, whatever the event:
 
 ### `attempt.submitted` and `attempt.graded`
 
+Both carry the same fields. An exam that grades itself sends only `attempt.submitted`, already with `is_graded` true. An attempt with answers to mark by hand sends `attempt.submitted` with `is_graded` false, then `attempt.graded` when a person finishes grading it.
+
 ```json
 {
   "attempt_id": 263,

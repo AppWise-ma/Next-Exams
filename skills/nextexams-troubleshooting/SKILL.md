@@ -23,7 +23,7 @@ With a Next Exams MCP connection, read-only tools are enough to diagnose: a key 
 | Attempt stuck "in progress" | The exam's auto-close rules (deadline, idle, window); scheduled tasks running | [scheduled tasks](references/docs/configuration/scheduled-tasks.md), [live monitoring](references/docs/features/live-monitoring.md) |
 | A menu item is missing, or a 403 | The app is off in App Manager, or the user's Next Exams role lacks the permission | [App Manager](references/docs/configuration/app-manager.md), [roles](references/docs/configuration/roles-and-permissions.md) |
 | An import skipped questions | The preview's warnings; run the `nextexams-question-import` validator on the file | [import and export](references/docs/features/import-export.md) |
-| MCP: "Missing MCP key", "Invalid or expired MCP key", 404, "HTTPS is required" | Key sent as `Authorization: Bearer nxm_...`; key revoked, expired or switched off; MCP Server app off; site not on HTTPS | [MCP server](references/docs/integrations/mcp-server.md) |
+| MCP: "Missing MCP key", "Invalid or expired MCP key", 404, "HTTPS is required" | Key sent as `Authorization: Bearer nxm_...`; key revoked, expired or switched off; MCP Server app off; site not on HTTPS | [MCP server](references/docs/configuration/mcp-server.md) |
 | REST API refused | Token scope, the token owner's role, the `Authorization` header stripped by the server (use `X-NextExams-Token`) | [REST API](references/docs/rest-api/getting-started.md) |
 | Webhooks pending or failing | The endpoint's answer, a private address refused, the scheduled task | [webhooks](references/docs/webhooks/setup.md) |
 | LTI launch fails | Platform registration, deployment id, the iframe and cookies | [LTI 1.3](references/docs/integrations/lti.md) |

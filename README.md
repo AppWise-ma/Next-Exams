@@ -55,7 +55,7 @@ Copy the skill folders you want into your agent's skills directory (for example 
 ## Connect your site (MCP)
 
 1. In Joomla, switch on the **MCP Server** app: **App Manager** in Next Exams (the grid button; in full-screen mode, the last item of the menu). It is off on a new site.
-2. Open **Configuration → MCP Server**. On the **Keys** tab, click **New MCP key**, set each toolset to **Off**, **Read** or **Read & write** (or use a quick choice: **Read only**, **Build exams** or **Everything I may**), click **Save**, and copy the key. It starts with `nxm_` and is shown once.
+2. Open **Configuration → MCP Server**. On the **Keys** tab, click **New key**, set each toolset to **Off**, **Read** or **Read & write** (or use a quick choice: **Read only**, **Build exams** or **Everything I may**), click **Make key**, and copy the key. It starts with `nxm_` and is shown once.
 3. Add the server to your AI client. For Claude Code:
 
    ```
@@ -74,7 +74,7 @@ Set-up for every client is in [`mcp/`](mcp/README.md). The key acts as you: the 
 
 - Product page and download: [nextsoftware.dev/joomla-extensions/next-exams](https://www.nextsoftware.dev/joomla-extensions/next-exams)
 - Live demo: [demo.nextsoftware.dev/next-exams](https://demo.nextsoftware.dev/next-exams)
-- Documentation: [nextsoftware.dev/documentation/next-exams](https://www.nextsoftware.dev/documentation/next-exams), including the [MCP Server](https://www.nextsoftware.dev/documentation/next-exams/integrations/mcp-server) page
+- Documentation: [nextsoftware.dev/documentation/next-exams](https://www.nextsoftware.dev/documentation/next-exams), including the [MCP Server](https://www.nextsoftware.dev/documentation/next-exams/configuration/mcp-server) page
 - Changelog: [nextsoftware.dev/changelogs/next-exams](https://www.nextsoftware.dev/changelogs/next-exams)
 - Joomla Extensions Directory: [Next Exams on the JED](https://extensions.joomla.org/extension/living/education-a-culture/next-exams/)
 - Support: open a ticket from your customer portal on nextsoftware.dev

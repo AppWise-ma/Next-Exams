@@ -209,4 +209,4 @@ An address not on the allowed list answers `403 IP_NOT_ALLOWED`, whatever the ke
 - [Worked example and advice](best-practices.md)
 - [Roles and permissions](../configuration/roles-and-permissions.md)
 - [Setting up webhooks](../webhooks/setup.md)
-- [MCP server](../integrations/mcp-server.md)
+- [MCP server](../configuration/mcp-server.md)

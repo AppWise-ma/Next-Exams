@@ -6,7 +6,7 @@ Next Exams is a large suite, and most sites do not need all of it. The **App Man
 
 ## What an app is
 
-An app is one capability. There are **thirty-two**, in five categories, and twenty-six of them can be switched off.
+An app is one capability. There are **thirty-three**, in five categories, and twenty-seven of them can be switched off.
 
 | Category | Apps |
 |---|---|
@@ -14,11 +14,17 @@ An app is one capability. There are **thirty-two**, in five categories, and twen
 | Learner experience | Certificates · Live Monitoring · Practice Mode · Site Modules |
 | Authoring | Tags · Custom Fields · Media Library · Math Rendering · Advanced Question Types · Visual Question Types · Exam Parts · Score Scales · Speaking · Listening Audio · Exam Blueprints · Versioning & Approval · Import / Export |
 | Insight | Analytics & Reports · Integrity Signals |
-| Integrations | Notifications & Email · Cohorts & Enrollment · Webhooks · LTI 1.3 · API Tokens · Joomla Ecosystem · Access Passes |
+| Integrations | Notifications & Email · Cohorts & Enrollment · Webhooks · LTI 1.3 · API Tokens · MCP Server · Joomla Ecosystem · Access Passes |
 
 The six **core** apps cannot be switched off. They have no toggle and no underlying setting, so a core app cannot be disabled even by a hand-crafted request. Everything the component fundamentally is — subjects, questions, exams, attempts, roles and settings — stays.
 
-Of the other twenty-six, all are **on by default except Access Passes**, which you switch on when you want to sell or hand out timed access.
+Of the other twenty-seven, all are **on by default except Access Passes and MCP Server**. Switch on Access Passes when you want to sell or hand out timed access, and MCP Server when you want AI assistants to work with Next Exams.
+
+### New in 6.5.0
+
+| App | What it adds | Guide |
+|---|---|---|
+| MCP Server | Lets AI assistants such as Claude work with your exams, questions, grading and results, with keys you control. **Off by default** | [MCP Server](mcp-server.md) |
 
 ### New in 6.3.0
 

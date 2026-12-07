@@ -110,14 +110,24 @@ The full feature list, grouped by what you are trying to do. Linked words open t
   - [REST API](rest-api/getting-started.md)
     - A documented API with an OpenAPI 3.1 description
     - Default-deny bearer tokens scoped per capability
-  - [MCP Server](integrations/mcp-server.md)
+  - [MCP Server](configuration/mcp-server.md)
     - Connect Claude, Cursor, VS Code and other AI assistants with an MCP key
     - 32 tools in eight toolsets: exams, question bank, grading, results, cohorts, certificates and access passes
     - Off / Read / Read & write per toolset, never beyond the key owner's role
     - A dry run for every change, and undo for 30 days
+  - [Agent Skills](agent-skills.md)
+    - Five skills for Claude: exam building, question import with checking scripts, MCP workflows, admin help, troubleshooting
+  - [Working with AI](working-with-ai/getting-started.md)
+    - Step-by-step guides: [AI Exam Builder](working-with-ai/ai-exam-builder.md), [questions from documents](working-with-ai/question-bank-from-documents.md), [diagnostic tests](working-with-ai/diagnostic-tests.md), [question variants](working-with-ai/question-variants.md), [AI grading](working-with-ai/ai-assisted-grading.md), [results reports](working-with-ai/results-reports.md), [weak questions](working-with-ai/weak-questions.md), [learners and admin](working-with-ai/learners-and-admin.md), [safety and control](working-with-ai/safety-and-control.md)
+  - Automation: [n8n](integrations/n8n.md), [Zapier](integrations/zapier.md) and [Make](integrations/make.md)
+    - Results, certificates and access passes into sheets, CRMs and mailing lists through webhooks
+  - Messaging: [e-mail](integrations/email.md), [Slack](integrations/slack.md) and [Microsoft Teams](integrations/microsoft-teams.md)
+    - Slack and Teams through a relay (n8n, Zapier, Make, Power Automate or a small script)
   - [Notifications](configuration/notifications.md)
     - Per-event email templates and merge tokens
     - A delivery queue with retry
+  - [Plugin events](integrations/plugin-events.md)
+    - Joomla events on submission, grading, certificate issue and access pass changes, for your own system plugin
 - **Administration**
   - [App Manager](configuration/app-manager.md)
     - Switch any of twenty-seven optional capabilities on or off

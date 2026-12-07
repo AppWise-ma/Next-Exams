@@ -48,7 +48,7 @@ A new secret signs the very next request. The old one stops at once, so give the
 | Event | Sent when |
 |---|---|
 | `attempt.submitted` | An attempt is handed in: by the examinee, by the timer, by an invigilator, or by the auto-close sweep |
-| `attempt.graded` | Every question of an attempt is graded. Straight after submission for an automatically graded exam; after a person grades the rest otherwise |
+| `attempt.graded` | A person finishes grading an attempt that had answers to mark by hand, or an attempt is graded again (a re-grade, or **Recalculate** of a score scale). An attempt that grades itself completely does not send it: its `attempt.submitted` already carries the final result |
 | `certificate.issued` | A passing attempt earns its certificate |
 | `pass.granted` | An [access pass](../features/access-passes.md) is granted — by hand, from a CSV import, through the REST API or by an extension — or extended. Not sent again for a retried grant with the same reference |
 | `pass.revoked` | An access pass is revoked |
@@ -57,7 +57,7 @@ A new secret signs the very next request. The old one stops at once, so give the
 
 An endpoint receives only the events it subscribes to. **An endpoint with no events ticked receives nothing**, which is worth checking first when a new endpoint seems dead.
 
-`attempt.graded` is usually the one a gradebook wants: its score is final. An attempt abandoned without being handed in sends nothing.
+A gradebook wants the final result. Subscribe to both `attempt.submitted` and `attempt.graded`, and keep the result when `is_graded` is `true`: for an exam that grades itself that is the `attempt.submitted`, for an exam with essays the `attempt.graded`. An attempt abandoned without being handed in sends nothing.
 
 The event pages in the **API Reference** list each event's fields with an example.
 
@@ -69,7 +69,7 @@ The event pages in the **API Reference** list each event's fields with an exampl
 2. Next Exams sends it straight away, with an 8-second timeout.
 3. **Any 2xx answer** is a success. Anything else, a timeout, or a redirect is a failure.
 4. A failed delivery is retried later, waiting 10, 20, 30 and then 40 minutes between attempts.
-5. After **five** attempts in all, it is marked dead and not tried again. You can still resend it by hand.
+5. After **five** attempts in all, it is marked failed and not tried again. You can still resend it by hand.
 
 **A slow or dead endpoint never breaks grading.** Delivery runs beside the result, not inside it. Failures are written to the `com_nextexams` log category.
 
@@ -83,13 +83,13 @@ The **Deliveries** tab lists every request sent, newest first: the event, the we
 
 | Status | Meaning |
 |---|---|
-| **Pending** | Waiting for its first try or for a retry |
+| **Waiting** | Waiting for its first try or for a retry |
 | **Delivered** | The receiver answered 2xx |
-| **Dead** | Failed five times. It is not tried again |
+| **Failed** | Failed five times. It is not tried again |
 
-- **Filter** by status or by webhook. **Dead** is the place to start when a receiver "didn't get" something.
-- **Resend** sends a delivery again now, with the same body and the current secret. The same delivery goes again, with the same `X-NextExams-Delivery` id, so a receiver that dedupes on it treats a resend as a repeat.
-- **Clear log** removes the delivered and dead rows. Pending rows stay, as they are still to be sent.
+- **Filter** by status or by webhook. **Failed** is the place to start when a receiver "didn't get" something.
+- **Send again** sends a delivery again now, with the same body and the current secret. The same delivery goes again, with the same `X-NextExams-Delivery` id, so a receiver that dedupes on it treats a resend as a repeat.
+- **Clear log** removes the delivered and failed rows. Waiting rows stay, as they are still to be sent.
 
 The log keeps finished deliveries for **30 days** by default. A Super User can change it to 1 to 365 days on the **Settings** tab.
 
@@ -123,7 +123,7 @@ Use both:
 - **A webhook says something happened**, at the moment it happens.
 - **The [REST API](../rest-api/getting-started.md) reads the full record** when you need it.
 
-A gradebook integration typically listens for `attempt.graded`, then fetches that attempt with `GET /attempts/{id}` if it needs every response. Polling the API for new results instead works, but it is slower and costs more requests.
+A gradebook integration typically listens for `attempt.submitted` and `attempt.graded`, keeps those with `is_graded` true, then fetches that attempt with `GET /attempts/{id}` if it needs every response. Polling the API for new results instead works, but it is slower and costs more requests.
 
 ---
 

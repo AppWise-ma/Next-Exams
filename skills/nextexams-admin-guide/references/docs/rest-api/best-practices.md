@@ -37,7 +37,7 @@ The token for this job needs `exams:read`, `attempts:read`, `reports:read`, `que
 ## Practical advice
 
 - **Page through lists.** Read `meta.total`, then step `offset` by `limit`. Do not raise `limit` to fetch everything in one request on a large site.
-- **Prefer webhooks to polling for new results.** `attempt.graded` tells you the moment a result is final; then fetch that one attempt. See [Setting up webhooks](../webhooks/setup.md).
+- **Prefer webhooks to polling for new results.** `attempt.submitted` (for an exam that grades itself) or `attempt.graded` (after hand marking) tells you the moment a result is final, with `is_graded` true; then fetch that one attempt. See [Setting up webhooks](../webhooks/setup.md).
 - **Wait for `is_graded`.** An attempt with an essay is `submitted` until a person grades it, and its score is not final until then.
 - **Keep option ids.** When you replace a question, send each option's `id` back. That is what keeps answers already given attached to the right option.
 - **Send `expected_version`** when more than one person or program may edit the same question, and handle `409 STALE` by reading again.
